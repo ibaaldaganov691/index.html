@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> AutoING— Продажа автомобилей</title>
+  <style>
+    
+    * iba {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+   
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 15px 0;
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    
+
+    
+    .btn {
+      display: inline-block;
+      background-color: #e74c3c;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background-color: #c0392b;
+    }
+   
+    .cars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin: 30px 0;
+    }
+
+    .car {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .car-img {
+      width: 100%;
+      height: 150px;
+      background-color: #ecf0f1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 15px;
+      font-weight: bold;
+      color: #7f8c8d;
+      border: 1px dashed #ccc;
+    }
+
+    .car-img img {
+  width: 100%;
+  height: 100%;  
+  display: block;
+}
+
+    .contacts-section {
+      background-color: #ecf0f1;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+   
+
+   
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+
+   
+    @media (max-width: 768px) {
+      header .container {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+    }
+    
+   
+  </style>
+</head>
+<body>
+
+ 
+  <header>
+    <div class="container">
+      <h1>AutoING</h1>
+      <nav>
+        <ul>
+          <li><a href="#container">Главная</a></li>
+          <li><a href="#catalog">Каталог</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section id="home" class="hero">
+    <div class="container">
+      <h2>Лучшие автомобили по выгодным ценам</h2>
+      <p>Широкий выбор новых и с пробегом. Гарантия качества!</p>
+      <a href="#catalog" class="btn">Смотреть каталог</a>
+    </div>
+  </section>
+
+ 
+  <section id="catalog">
+    <div class="container">
+      <h2 style="text-align: center; margin: 40px 0 20px;">Каталог автомобилей</h2>
+      <div class="cars-grid">
+        <div class="car">
+          <div class="car-img">
+            <img src="https://avatars.mds.yandex.net/get-autoru-vos/2157387/ac2cf67c60c748ac18f4ba17bf5e6b65/1200x900" alt="Toyota Camry" width="300px"></div>
+          <h3>Toyota Camry</h3>
+          <p>Год: 2023<br>Пробег: 15 000 км<br>Цена: 1 500 000 ₽</p>
+          <a href="https://avatars.mds.yandex.net/get-autoru-vos/2157387/ac2cf67c60c748ac18f4ba17bf5e6b65/1200x900" class="btn">Подробнее</a>
+        </div>
+        <div class="car">
+          <div class="car-img">
+             <img src="https://avatars.mds.yandex.net/get-entity_search/2102351/1236011881/S600xU_2x" alt="BMW X5"></div>         
+          <h3>BMW X5</h3>
+          <p>Год: 2022<br>Пробег: 40 000 км<br>Цена: 4 200 000 ₽</p>
+          <a href="https://avatars.mds.yandex.net/get-entity_search/2102351/1236011881/S600xU_2x" class="btn">Подробнее</a>
+        </div>
+        <div class="car">
+          <div class="car-img"> 
+            <img src="https://avatars.mds.yandex.net/get-autoru-vos/2028593/123ece4f9218b7496f92d4aa25546635/1200x900" alt="Kia Rio"></div>
+          <h3>Kia Rio</h3>
+          <p>Год: 2024<br>Пробег: 5 000 км<br>Цена: 1 100 000 ₽</p>
+          <a href="https://avatars.mds.yandex.net/get-autoru-vos/2028593/123ece4f9218b7496f92d4aa25546635/1200x900" class="btn">Подробнее</a>
+        </div>
+        <div class="car">
+          <div class="car-img"><img src="https://avatars.mds.yandex.net/get-entity_search/2115421/1220243362/S600xU_2x" alt="Hyundai Solaris"></div>
+          <h3>Hyundai Solaris</h3>
+          <p>Год: 2023<br>Пробег: 20 000 км<br>Цена: 950 000 ₽</p>
+          <a href="https://avatars.mds.yandex.net/get-entity_search/2115421/1220243362/S600xU_2x" class="btn">Подробнее</a>
+        </div>
+
+        <div class="car">
+            <div class="car-img"> 
+              <img src="https://a.d-cd.net/7IAAAgJ_cuA-960.jpg" alt="BMW M5 E60"></div>
+            <h3>BMW M5 E60</h3>
+            <p>Год: 2024<br>Пробег: 14 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://a.d-cd.net/7IAAAgJ_cuA-960.jpg" class="btn">Подробнее</a>
+          </div>
+
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/4697556/ccf956540672da30d728c2dbb5364b5e/1200x900" alt="BMW M5 F90"></div>
+            <h3>BMW M5 F90</h3>
+            <p>Год: 2018<br>Пробег: 9 000 км<br>Цена: 7 000 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/4697556/ccf956540672da30d728c2dbb5364b5e/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-entity_search/2340476/1235801932/S600xU_2x" alt="mercedes 221"></div>
+            <h3>mercedes 221</h3>
+            <p>Год: 2024<br>Пробег: 6 000 км<br>Цена: 1 300 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-entity_search/2340476/1235801932/S600xU_2x" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/i?id=cb64077511eaeb3bc2fd9ac096d9cf3e84c8a88a-5208330-images-thumbs&n=13" alt="Kia optima"></div>
+            <h3>Kia optima</h3>
+            <p>Год: 2024<br>Пробег: 15 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/i?id=cb64077511eaeb3bc2fd9ac096d9cf3e84c8a88a-5208330-images-thumbs&n=13" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/4580614/1096dda008290e6ee4b27b81287dec08/1200x900" alt="Škoda Rapid"></div>
+            <h3>Škoda Rapid</h3>
+            <p>Год: 2017<br>Пробег: 17 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/4580614/1096dda008290e6ee4b27b81287dec08/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/4249454/01d0eda0743127e997d9ef1c0a920759/1200x900" alt="ВАЗ-2107 "></div>
+            <h3>ВАЗ-2107 </h3>
+            <p>Год:  1982–1991<br>Пробег: 18 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/4249454/01d0eda0743127e997d9ef1c0a920759/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://img.freepik.com/premium-photo/sleek-black-convertible-sports-car-showcased-modern-studio-with-dramatic-lighting_698249-14416.jpg?semt=ais_hybrid&w=740" alt="Lamborghini"></div>
+            <h3>Lamborghini</h3>
+            <p>Год: 2024<br>Пробег: 19 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://img.freepik.com/premium-photo/sleek-black-convertible-sports-car-showcased-modern-studio-with-dramatic-lighting_698249-14416.jpg?semt=ais_hybrid&w=740" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/10637031/07e84f26eeeb7389f49299210cab7413/584x438" alt="Dodge Challenger"></div>
+            <h3>Dodge Challenger</h3>
+            <p>Год: 2024<br>Пробег: 19 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/10637031/07e84f26eeeb7389f49299210cab7413/584x438" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://s.yimg.com/ny/api/res/1.2/zIZUqbqskULU9bXfOCbpwA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTY0MQ--/https://media.zenfs.com/en/autos.autoweek.com/2b5bb8e094ce88639ca751da28392dc9" alt="Мустанг "></div>
+            <h3>Мустанг </h3>
+            <p>Год: 2024<br>Пробег: 19 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://s.yimg.com/ny/api/res/1.2/zIZUqbqskULU9bXfOCbpwA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTY0MQ--/https://media.zenfs.com/en/autos.autoweek.com/2b5bb8e094ce88639ca751da28392dc9" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://i.ytimg.com/vi/Ks16uq9RzK0/maxresdefault.jpg" alt="Kia Rio"></div>
+            <h3>гранта</h3>
+            <p>Год: 2024<br>Пробег: 20 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://i.ytimg.com/vi/Ks16uq9RzK0/maxresdefault.jpg" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/4333712/01c05407122f4d2681c41622d34e5c31/1200x900" alt="Kia Rio"></div>
+            <h3>ВАЗ-2115</h3>
+            <p>Год: 2024<br>Пробег: 21 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/4333712/01c05407122f4d2681c41622d34e5c31/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/i?id=06be0be6e9afdba7e68d972849accb83_l-12420874-images-thumbs&n=13" alt="Rolls-Royce "></div>
+            <h3>Rolls-Royce </h3>
+            <p>Год: 2024<br>Пробег: 22 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/i?id=06be0be6e9afdba7e68d972849accb83_l-12420874-images-thumbs&n=13" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/2028593/123ece4f9218b7496f92d4aa25546635/1200x900" alt="Kia Rio"></div>
+            <h3>Kia Rio</h3>
+            <p>Год: 2024<br>Пробег: 23 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/2028593/123ece4f9218b7496f92d4aa25546635/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/4559796/7f1756da37530f7ad4de91afe413aeba/1200x900" alt="Lada Priora"></div>
+            <h3>Lada Priora</h3>
+            <p>Год: 2013<br>Пробег: 24 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/4559796/7f1756da37530f7ad4de91afe413aeba/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/2113863/e12e29f09bc7e46921ebdc884211cdf2/1200x900" alt="Changan"></div>
+            <h3>Changan</h3>
+            <p>Год: 2025<br>Пробег: 25 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/2113863/e12e29f09bc7e46921ebdc884211cdf2/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://i.pinimg.com/736x/bb/db/f0/bbdbf0ed015f4d5cbaf8ea202d3f78e9.jpg" alt="211"></div>
+            <h3>211</h3>
+            <p>Год: 2024<br>Пробег: 26 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://i.pinimg.com/736x/bb/db/f0/bbdbf0ed015f4d5cbaf8ea202d3f78e9.jpg" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/1879846/214dff65fc3fcd2a37fa7d151b2ec94b/1200x900" alt="ГАЗ-21"></div>
+            <h3>ГАЗ-21</h3>
+            <p>Год: 1999<br>Пробег: 27 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/1879846/214dff65fc3fcd2a37fa7d151b2ec94b/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/2171484/1889cd7f37a483b805bf0a2d8c259416/1200x900" alt="ВАЗ-2124"></div>
+            <h3>ВАЗ-2124</h3>
+            <p>Год: 2001<br>Пробег: 29 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/2171484/1889cd7f37a483b805bf0a2d8c259416/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/get-autoru-vos/2181339/e36bf6a2236efb8cf5bd6d0cd608f39b/1200x900" alt="Infiniti "></div>
+            <h3>Infiniti </h3>
+            <p>Год: 2013<br>Пробег: 29 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/get-autoru-vos/2181339/e36bf6a2236efb8cf5bd6d0cd608f39b/1200x900" class="btn">Подробнее</a>
+          </div>
+          <div class="car">
+            <div class="car-img"> 
+              <img src="https://avatars.mds.yandex.net/i?id=cc983ed79e0bd15cb7a1053f5bbd7052_l-5191097-images-thumbs&n=13" alt="Audi "></div>
+            <h3>Audi </h3>
+            <p>Год: 2018<br>Пробег: 28 000 км<br>Цена: 1 100 000 ₽</p>
+            <a href="https://avatars.mds.yandex.net/i?id=cc983ed79e0bd15cb7a1053f5bbd7052_l-5191097-images-thumbs&n=13" class="btn">Подробнее</a>
+          </div>
+         
+           
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="contacts" class="contacts-section">
+    <div class="container">
+      <h2>Контакты</h2>
+      <p>контакты: +7 (962) 641-36-36</p>
+      <p>почта: AldaganovIYa24@gmail.com</p>
+      <p>город:г.Алхасты, ул. мира, д. 26</p>
+    </div>
+  </section>
+
+ 
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 AutoING. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
